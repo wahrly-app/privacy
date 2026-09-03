@@ -11,9 +11,9 @@ Stand: 2. September 2026
 Diese Nutzungsbedingungen gelten für die Android-App **Wahrly**
 (Paket-ID: `com.wahrly.policies`), angeboten von:
 
-Robert Peringer
-Ittlinger Hauptstraße 17
-94315 Straubing
+Robert Peringer  
+Ittlinger Hauptstraße 17  
+94315 Straubing  
 Deutschland
 
 E-Mail: FsNaviVfr@gmail.com
