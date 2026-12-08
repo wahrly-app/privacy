@@ -6,7 +6,7 @@ title: Datenschutzerklärung – Wahrly
 
 [Nutzungsbedingungen](nutzungsbedingungen.md) · [Impressum](impressum.md) · [English](index.md)
 
-Stand: 7. Dezember 2026
+Stand: 8. Dezember 2026
 
 Diese Datenschutzerklärung gilt für die Android-App **Wahrly**
 (Paket-ID: `com.wahrly.policies`).
@@ -63,14 +63,15 @@ automatische Erfassung verstrichener Beiträge ein (standardmäßig aus), legt d
 App für verstrichene Zahlungsintervalle selbst solche Einträge an, höchstens 24
 je Police und Durchlauf.
 
-**Anzeige auf dem Bildschirm:** Benachrichtigungen und das Widget zeigen unter
-anderem Bezeichnungen und Beträge Ihrer Policen. Wer Ihren Startbildschirm oder
+**Anzeige auf dem Bildschirm:** Benachrichtigungen zeigen Bezeichnungen und
+Termine Ihrer Policen, das Widget zusätzlich Beträge. Wer Ihren Startbildschirm oder
 Sperrbildschirm sieht, kann sie lesen. Sie können das Widget entfernen und die
 Anzeige von Benachrichtigungen in den Android-Einstellungen einschränken.
 
 **Löschen:** Löschen Sie eine Police, werden auch ihre Beitragszahlungen und die
 daran hinterlegten Dokumente von Ihrem Gerät gelöscht. Einzelne Zahlungen und
-Dokumente können Sie auch gesondert löschen.
+Dokumente können Sie auch gesondert löschen. Zahlungen, die Sie unter einem
+freien Namen ohne Bezug zu einer Police erfasst haben, löschen Sie einzeln.
 
 ### 3.2 Von Ihnen hinterlegte Dokumente
 
@@ -86,7 +87,8 @@ einschließlich ihrer Metadaten.
 
 Für eine Aufnahme übergibt die App die Aufgabe an die Kamera-App Ihres Geräts.
 Diese schreibt das Bild in eine vorübergehende Datei, die nach der Übernahme
-oder beim Abbruch gelöscht wird. Ob die Kamera-App zusätzlich eine eigene Kopie
+oder beim Abbruch gelöscht wird; bleibt sie nach einer Unterbrechung zurück,
+entfernt die App sie bei einem späteren Start. Ob die Kamera-App zusätzlich eine eigene Kopie
 behält, entscheidet sie selbst.
 
 Ein Dokument kann mehr enthalten als die Eingabefelder, etwa Name, Anschrift,
@@ -112,7 +114,8 @@ Ablauf und Fehlern an Google senden; Policendaten gehören nicht dazu. Siehe die
 Hat mindestens eine Police oder Zahlung eine andere Währung als die eingestellte
 Anzeigewährung, ruft die App Wechselkurse der Europäischen Zentralbank über die
 Frankfurter API ab (`api.frankfurter.dev`), beim Öffnen der App, bei Änderungen
-und beim Aktualisieren des Widgets, höchstens einmal in 24 Stunden. Kommt keine
+und beim Aktualisieren des Widgets, nach einem erfolgreichen Abruf frühestens wieder
+nach 24 Stunden; schlägt einer fehl, versucht sie es erneut. Kommt keine
 Fremdwährung vor, findet kein Abruf statt. Die Anfrage enthält keine Ihrer
 Eingaben. Wie bei jeder Netzwerkanfrage sehen der Betreiber und sein
 Dienstleister (Cloudflare) Ihre IP-Adresse; wie lange sie dort gespeichert wird,
@@ -158,7 +161,8 @@ Frankfurter API mit Cloudflare (Wechselkurse) und GitHub (Rechtstexte).
 Ist die automatische Sicherung von Android aktiviert, sichert das Betriebssystem
 die Datenbank der App und die hinterlegten Dokumente in Ihrem Google-Konto; auch
 die Geräteübertragung beim Gerätewechsel umfasst sie. Der Anbieter hat darauf
-keinen Zugriff. Sie können die Sicherung in den Android-Einstellungen
+keinen Zugriff. Die Cloud-Sicherung ist je App auf etwa 25 MB begrenzt; wird
+das überschritten, sichert Android die App nicht. Sie können die Sicherung in den Android-Einstellungen
 abschalten. Näheres in der Dokumentation zur
 [automatischen Sicherung](https://developer.android.com/identity/data/autobackup).
 
@@ -180,7 +184,13 @@ Sie haben nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung
 (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18),
 Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf
 Grundlage berechtigter Interessen (Art. 21), jeweils soweit die Voraussetzungen
-vorliegen. Ihre Daten in der App können Sie selbst einsehen, ändern und löschen.
+vorliegen.
+
+**Widerspruchsrecht:** Gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1
+lit. f DSGVO können Sie aus Gründen, die sich aus Ihrer besonderen Situation
+ergeben, jederzeit Widerspruch einlegen.
+
+Ihre Daten in der App können Sie selbst einsehen, ändern und löschen.
 Für alles Weitere wenden Sie sich an die Adresse in Abschnitt 10.
 
 Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, für den

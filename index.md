@@ -6,7 +6,7 @@ title: Privacy Policy – Wahrly
 
 [Terms of Use](terms.md) · [Impressum / Legal Notice](impressum.md) · [Deutsch](datenschutz.md)
 
-Last updated: December 7, 2026
+Last updated: December 8, 2026
 
 This privacy policy applies to the Android app **Wahrly**
 (package ID: `com.wahrly.policies`).
@@ -57,14 +57,15 @@ amount, currency and date. If you turn on automatic logging of elapsed premiums
 in the settings (off by default), the app creates such entries itself for
 elapsed payment intervals, at most 24 per policy and run.
 
-**What is visible on screen:** notifications and the widget show, among other
-things, descriptions and amounts of your policies. Anyone who sees your home
+**What is visible on screen:** notifications show descriptions and dates of your
+policies, the widget also shows amounts. Anyone who sees your home
 screen or lock screen can read them. You can remove the widget and restrict
 notification display in the Android settings.
 
 **Deleting:** deleting a policy also deletes its premium payments and the
 documents attached to them from your device. You can also delete single payments
-and documents.
+and documents. Payments you recorded under a free name, not linked to a policy,
+are deleted individually.
 
 ### 3.2 Documents you attach
 
@@ -78,7 +79,8 @@ copied unchanged, including their metadata.
 
 To take a picture, the app hands the task to the camera app on your device. That
 app writes the image into a temporary file, which is deleted after import or on
-cancelling. Whether the camera app keeps its own copy is up to that app.
+cancelling; if an interruption leaves it behind, the app removes it at a later
+start. Whether the camera app keeps its own copy is up to that app.
 
 A document can contain more than the input fields, such as name, address,
 contract number or health information. Please bear that in mind. The app does
@@ -102,7 +104,8 @@ part of it. See [Google's Privacy Policy](https://policies.google.com/privacy).
 If at least one policy or payment uses a currency other than the selected display
 currency, the app fetches European Central Bank exchange rates through the
 Frankfurter API (`api.frankfurter.dev`) when the app is opened, when entries
-change and when the widget updates, at most once every 24 hours. Without a
+change and when the widget updates, and after a successful request not again for 24
+hours; a failed request is retried. Without a
 foreign currency no request is made. The request contains none of your input. As
 with any network request, the operator and its provider (Cloudflare) see your IP
 address; they determine how long it is retained.
@@ -144,7 +147,8 @@ with Cloudflare (exchange rates) and GitHub (legal texts).
 
 If Android's automatic backup is enabled, the operating system backs up the app's
 database and attached documents to your Google Account; device-to-device transfer
-includes them too. The developer has no access to this. You can turn backup off
+includes them too. The developer has no access to this. Cloud backup is limited to about 25 MB per
+app; above that, Android does not back the app up. You can turn backup off
 in the Android settings. See the documentation on
 [Auto Backup](https://developer.android.com/identity/data/autobackup).
 
@@ -164,7 +168,12 @@ it on.
 Under the GDPR you have the right of access (Art. 15), rectification (Art. 16),
 erasure (Art. 17), restriction of processing (Art. 18), data portability
 (Art. 20) and objection to processing based on legitimate interests (Art. 21),
-each where the requirements are met. You can view, change and delete your data
+each where the requirements are met.
+
+**Right to object:** you may object at any time, on grounds relating to your
+particular situation, to processing based on Art. 6(1)(f) GDPR.
+
+You can view, change and delete your data
 in the app yourself. For anything else, use the address in Section 10.
 
 You may lodge a complaint with a data protection authority; the one responsible

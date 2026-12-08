@@ -172,7 +172,7 @@ löschen oder lokal gespeicherte Daten auf andere Weise entfernen.
 
 Verlassen Sie sich bitte nicht allein auf Wahrly, wenn es um vertragliche Verpflichtungen aus Policen oder andere wichtige Angaben geht.
 
-Das gilt unverändert auch dann, wenn Sie einen Policendokument in der App hinterlegt
+Das gilt unverändert auch dann, wenn Sie ein Dokument in der App hinterlegt
 haben. Die App speichert dabei lediglich eine Kopie einer Datei; sie prüft
 deren Inhalt nicht, bestätigt ihn nicht und macht ihn nicht beweiskräftig. Eine
 solche Kopie ist kein rechtsgültiger Zahlungsnachweis gegenüber einem
@@ -228,7 +228,7 @@ Anforderungen.
 Änderungen gelten für die künftige Nutzung der App und für künftige
 Käufe. Verlangt das anwendbare Recht für eine Änderung, die ein
 bestehendes Vertragsverhältnis betrifft (etwa ein laufendes
-Premium-Police), Ihre Zustimmung, nehmen wir die Änderung nur mit
+Premium-Abonnement), Ihre Zustimmung, nehmen wir die Änderung nur mit
 Ihrer Zustimmung oder soweit sonst gesetzlich zulässig vor. Soweit
 erforderlich, informieren wir Sie in geeigneter Weise über wesentliche
 Änderungen.
@@ -279,7 +279,7 @@ Voraussetzungen dafür vorliegen.
 Während des maßgeblichen Zeitraums stellen wir Ihnen die Aktualisierungen
 bereit, die erforderlich sind, damit die App vertragsgemäß bleibt;
 Sicherheitsaktualisierungen gehören dazu. Maßgeblicher Zeitraum ist bei
-Premium die Laufzeit Ihres Policen.
+Premium die Laufzeit Ihres Abonnements.
 
 Die Bereitstellung erfolgt über Google Play, das Sie auch über verfügbare
 Aktualisierungen informiert. In der App finden Sie im Bereich „Über“ unter

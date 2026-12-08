@@ -216,7 +216,7 @@ developments, or legal requirements.
 Changes apply to future use of the app and future purchases. Where
 applicable law requires your consent for a change affecting an
 existing contractual relationship (for example, an active Premium
-policy), we will only apply that change with your consent, or
+subscription), we will only apply that change with your consent, or
 as otherwise permitted by law. Where required, we will notify you of
 material changes in an appropriate manner.
 
@@ -264,7 +264,7 @@ doing so are met.
 During the relevant period we provide you with the updates that are
 necessary for the app to remain in conformity with the contract, security
 updates included. For Premium, the relevant period is the term of your
-policy.
+subscription.
 
 Updates are provided through Google Play, which also informs you when one
 is available. Inside the app, the "About" area carries a corresponding
